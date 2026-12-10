@@ -1,0 +1,26 @@
+{
+  "repo": "blender-full-setup",
+  "product": "Blender Full",
+  "kind": "creative",
+  "install_type": "mylunora-web",
+  "install_url": "https://mylunora.art/",
+  "batch": "20-tier-1-1-mylunora",
+  "format": "license-md-mylunora-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "blender",
+    "blender-windows",
+    "desktop-utility",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10",
+    "creative-suite",
+    "design-tools",
+    "image-editing"
+  ],
+  "site": "mylunora.art",
+  "product_title": "Blender Full Windows Setup",
+  "preview_image": "banner.png",
+  "product_key": "blender"
+}
